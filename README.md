@@ -1,5 +1,5 @@
 
-# MarkovMania
+# markov-mania
 
 A GTK based app that generates text from custom data.
 
@@ -7,7 +7,7 @@ A GTK based app that generates text from custom data.
 
 1. **Clone the repository and navigate inside**
     ```sh
-    git clone https://github.com/yorunoken/MarkovMania && cd MarkovMania
+    git clone https://github.com/yorunoken/markov-mania && cd markov-mania
     ```
 
 2. **Build using cargo**
@@ -19,8 +19,8 @@ A GTK based app that generates text from custom data.
 
 1. **After building, you can run the binary**
    ```sh
-   chmod +x ./target/release/MarkovMania
-   ./target/release/MarkovMania
+   chmod +x ./target/release/markov-mania
+   ./target/release/markov-mania
    ```
 
 ## Screenshots
